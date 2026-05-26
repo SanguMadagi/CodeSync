@@ -1,0 +1,52 @@
+# Java/Maven build files
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.ctxt
+.mtj.tmp/
+*.rar
+backend/target/
+
+# Node/React
+node_modules/
+frontend/node_modules/
+dist/
+build/
+.npm
+.eslintcache
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Spring Boot specific
+backend/.apt_generated
+backend/.factorypath
+backend/.settings
+backend/.project
+backend/.classpath
+
+# Vite/React specific
+frontend/dist
+frontend/dist-ssr
+frontend/*.local
