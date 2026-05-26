@@ -2,7 +2,6 @@
 
 CodeSync is a premium, production-style real-time collaborative coding platform built with Spring Boot, React, and MongoDB. It allows developers to create coding rooms, invite others, and write code together in real-time with zero latency.
 
-![Landing Page Preview](https://via.placeholder.com/800x400?text=CodeSync+Premium+UI+Preview)
 
 ## 🚀 Features
 
